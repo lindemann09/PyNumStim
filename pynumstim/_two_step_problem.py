@@ -66,6 +66,11 @@ class TwoStepArithmetic(MathProblem):
     def calc(self) -> TPyNum:
         return self.step2.calc()
 
+    def is_correct(self):
+        if self.result is None:
+            return False
+        return self.calc() == self.result.py_number()
+
     def tex(self, brackets: bool = True) -> str:
         part1 = self.step1.tex()
         part2 = self.step2.tex().split(maxsplit=1)[1]
