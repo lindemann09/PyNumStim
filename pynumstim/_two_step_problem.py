@@ -8,6 +8,7 @@ from ._simple import SimpleArithmetic, TProperties
 
 
 class TwoStepArithmetic(MathProblem):
+
     def __init__(
         self,
         operand1: TNum,
